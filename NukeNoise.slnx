@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/NukeNoise.Presentation/NukeNoise.Presentation.csproj" Id="ba979c6d-46ec-4001-8102-249473e12649" />
+  <Project Path="src/NukeNoise/NukeNoise.csproj" />
+</Solution>
